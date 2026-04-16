@@ -1,0 +1,74 @@
+.flota {
+    border-bottom: 3px solid black;
+    height: 80px;
+    padding-right: 20px;
+}
+
+/* BOTONES NAV */
+.Flotante {
+    float: right;
+    padding: 5px 15px;
+    margin: 25px 10px 0 0;
+    border: 2px solid black;
+    background: white;
+}
+
+/* LIMPIAR FLOAT */
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* CONTENEDOR */
+.interfaz3 {
+    padding: 20px;
+}
+
+/* SIDEBARS */
+.sidebar {
+    float: left;
+    width: 20%;
+    border: 3px solid black;
+    padding: 10px;
+    box-sizing: border-box;
+    background: white;
+}
+
+/* CENTRO */
+.center {
+    float: left;
+    width: 55%;
+    margin: 0 2.5%;
+    border: 3px solid black;
+    padding: 10px;
+    box-sizing: border-box;
+    background: white;
+}
+
+/* CAJAS */
+.box {
+    border: 2px solid black;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+/* VIDEO */
+.video {
+    border: 3px solid black;
+    padding: 10px;
+}
+
+.video iframe {
+    width: 100%;
+    height: 250px;
+}
+
+/* IMAGEN */
+.img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border: 2px solid black;
+    margin-bottom: 10px;
+}
